@@ -1,0 +1,10 @@
+
+# 1. Ferramenta 
+
+## Google Colab
+
+Programar em Python e criar análises de dados complexas sem precisar configurar nada no seu computador. O Google Colab torna isso possível e facilita a vida de estudantes, cientistas de dados e entusiastas de inteligência artificial.
+
+Iremos apenas focar no código e nos resultados, deixando a parte pesada da infraestrutura por conta do Google, o Google Colab é a solução ideal. Trata-se de um serviço gratuito em nuvem que permite escrever e executar códigos Python diretamente pelo navegador.
+
+Ele funciona como um notebook interativo, no qual é possível combinar códigos executáveis com textos explicativos, imagens e gráficos em um único documento. O Google Colab tem como principal objetivo democratizar o desenvolvimento de projetos em Ciência de Dados e Machine Learning, permitindo a execução de tarefas complexas sem exigir um computador potente.

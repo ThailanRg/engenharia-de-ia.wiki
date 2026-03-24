@@ -19,4 +19,8 @@ Comando para imprimir o valor
 
 `print('teste')`
 
+Declarar variavel
+
+`produto1 = 5`
+
 

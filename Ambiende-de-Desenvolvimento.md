@@ -15,8 +15,8 @@ Ele funciona como um notebook interativo, no qual é possível combinar códigos
 
 # Python
 
-## Comandos
+Comando para imprimir o valor
 
-print('teste')
+`print('teste')`
 
 

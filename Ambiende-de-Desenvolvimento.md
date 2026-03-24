@@ -13,3 +13,10 @@ Ele funciona como um notebook interativo, no qual é possível combinar códigos
 
 <img width="753" height="108" alt="image" src="https://github.com/user-attachments/assets/6c5df789-0009-4379-9b1e-4428fdd84c1b" />
 
+## Python
+
+### Comandos
+
+print('teste')
+
+

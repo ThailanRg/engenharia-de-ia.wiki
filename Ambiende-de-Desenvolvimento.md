@@ -1,5 +1,5 @@
 
-# 1. Google Colab
+# Google Colab
 
 Programar em Python e criar análises de dados complexas sem precisar configurar nada no seu computador. O Google Colab torna isso possível e facilita a vida de estudantes, cientistas de dados e entusiastas de inteligência artificial.
 
@@ -9,7 +9,7 @@ Ele funciona como um notebook interativo, no qual é possível combinar códigos
 
 ## Anatomia
 
-Célula
+### Célula
 
 <img width="753" height="108" alt="image" src="https://github.com/user-attachments/assets/6c5df789-0009-4379-9b1e-4428fdd84c1b" />
 

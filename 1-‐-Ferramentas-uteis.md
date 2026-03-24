@@ -1,7 +1,5 @@
 
-# 1. Ferramenta 
-
-## Google Colab
+# 1. Google Colab
 
 Programar em Python e criar análises de dados complexas sem precisar configurar nada no seu computador. O Google Colab torna isso possível e facilita a vida de estudantes, cientistas de dados e entusiastas de inteligência artificial.
 

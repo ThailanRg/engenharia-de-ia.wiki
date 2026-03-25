@@ -50,9 +50,17 @@ Para adicionar varivel dentro de string, podemos usar também a concatenação
 
 `print("A pessoa" + str(nome))`
 
-Receber input
+Receber input to tipo string
 
 `input("Digite seu nome")`
+
+Receber input do tipo float
+
+`float(input("Digite seu nome"))`
+
+Criar condicionais
+
+<img width="499" height="263" alt="image" src="https://github.com/user-attachments/assets/35fbb27a-85a3-4fc4-abb4-15df38625733" />
 
 
 

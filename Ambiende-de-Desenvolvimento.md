@@ -15,12 +15,23 @@ Ele funciona como um notebook interativo, no qual é possível combinar códigos
 
 # Python
 
-Comando para imprimir o valor
-
-`print('teste')`
-
-Declarar variavel
+## Váriaveis
 
 `produto1 = 5`
 
+## Metodos Uteis
+
+`print('teste')`
+
+`type(nome_da_variavel)`
+
+<img width="414" height="95" alt="image" src="https://github.com/user-attachments/assets/abc822a1-3729-4f05-988a-ae560920aed2" />
+
+`print(texto.lower())`
+
+Por tudo em maiusculo
+`print(texto.upper())`
+
+Remover espacamento 
+`print(texto.strip())`
 

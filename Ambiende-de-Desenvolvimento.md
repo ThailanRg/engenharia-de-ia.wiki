@@ -30,8 +30,30 @@ Ele funciona como um notebook interativo, no qual é possível combinar códigos
 `print(texto.lower())`
 
 Por tudo em maiusculo
+
 `print(texto.upper())`
 
 Remover espacamento 
+
 `print(texto.strip())`
+
+
+Subistuir uma coisa por outra
+
+`print(texto.replace("  ", ""))`
+
+Criar interpolação, é possivel adicionar variavel dentro de texto, mas é necessário adicionar a palavra f no começo, e a variavel entre chaves
+
+`print(f "A pessoa se chama {nome} ")`
+
+Para adicionar varivel dentro de string, podemos usar também a concatenação
+
+`print("A pessoa" + str(nome))`
+
+Receber input
+
+`input("Digite seu nome")`
+
+
+
 
